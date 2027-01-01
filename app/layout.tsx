@@ -24,6 +24,7 @@ export default function RootLayout({
         <main className="pt-16 min-h-screen">
           {children}
         </main>
+        <a href="mailto:support@jot.rocks?subject=%5BPickle%20App%5D%20App%20support" style={{ display: "block", textAlign: "center", fontSize: 14, padding: 12, textDecoration: "underline" }}>App support</a>
       </body>
     </html>
   );
